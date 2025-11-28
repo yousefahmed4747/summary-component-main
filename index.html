@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frontend Mentor | Results summary component</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="images\favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="blue-card">
+        <div class="blue-card-content">
+          <div class="header">
+            <h1 class="your-result">Your Result</h1>
+          </div>
+
+          <div class="result-circle">
+            <div class="number">76</div>
+            <div class="of">of 100</div>
+          </div>
+
+          <div class="paragraph">
+            <h2 class="great">Great</h2>
+            <p class="great-paragraph">
+              You scored higher than 65% of the people who have taken these
+              tests.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="white-card">
+        <div class="header">
+          <h1>Summary</h1>
+        </div>
+
+        <div class="cards">
+          <div class="card div-reaction">
+            <img src="images\icon-reaction.svg" alt="reacion-photo" />
+            <div class="div-text">
+              <span class="text reaction">Reacion</span>
+            </div>
+
+            <span class="score">80 <span class="of-hundred"> /100</span></span>
+          </div>
+
+          <div class="card div-memory">
+            <img src="images\icon-memory.svg" alt="memory-photo" />
+            <div class="div-text"><span class="text memory">Memory</span></div>
+
+            <span class="score">92<span class="of-hundred"> /100</span></span>
+          </div>
+
+          <div class="card div-verbal">
+            <img src="images\icon-verbal.svg" alt="verbal-photo" />
+            <div class="div-text"><span class="text verbal">Verbal</span></div>
+            <span class="score">61<span class="of-hundred"> /100</span></span>
+          </div>
+
+          <div class="card div-visual">
+            <img src="images\icon-visual.svg" alt="visual-photo" />
+
+            <div class="div-text">
+              <span class="text visual"> Visual </span>
+            </div>
+            <span class="score">73<span class="of-hundred"> /100</span></span>
+          </div>
+        </div>
+
+        <button>Continue</button>
+      </div>
+    </div>
+  </body>
+</html>
